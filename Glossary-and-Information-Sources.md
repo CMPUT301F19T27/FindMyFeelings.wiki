@@ -6,4 +6,6 @@
 
 -Please clearly state the open source license for your project.
 
+# Glossary
+
 **User**: a person using the app
