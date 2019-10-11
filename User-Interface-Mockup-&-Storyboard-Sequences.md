@@ -6,4 +6,4 @@ To do:
 
 -Within the diagrams, reference the relevant requirements. Convincingly show all the requirements are covered
 
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/surprisedpika.png)
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/FindMyFeelings.png)
