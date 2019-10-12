@@ -1,6 +1,6 @@
 # User Interface Layout
 -Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. 
-
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/OnLaunch.PNG)
 
 
 
