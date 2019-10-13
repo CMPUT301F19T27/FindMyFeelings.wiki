@@ -14,6 +14,8 @@ Once the requirement is met the user can login. Pressing cancel will reopen the 
 **Sign-up:** a Create Account Dialog will appear. The user can either fill in the requirements of creating an account (having a valid username, password) or press cancel to return to the Sign-Up/Sign-In dialog.
 
 
+
+
 **Figure 2.**
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/MyMood_FollowMood.PNG)
 
