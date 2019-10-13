@@ -5,4 +5,4 @@
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/UML.jpeg)
 
-![UML](https://raw.githubusercontent.com/CMPUT301F19T27/FindMyFeelings/master/images/UML/UML.jpg)
+![UML](images/UML/UML.jpg)
