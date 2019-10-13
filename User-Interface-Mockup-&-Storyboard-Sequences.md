@@ -4,11 +4,11 @@
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/OnLaunch.PNG)
 
-**Figure 1.** Upon app startup the Sign-Up/Sign-In dialog appears over the Login Screen. 
+**Figure 1.** Upon app startup the _Sign-Up/Sign-In_ dialog appears over the Login Screen. 
 
-The user has two options:**Sign-In** or **Sign-Up**.
+The user has two options: **Sign-In** or **Sign-Up**.
 
 **Sign-In:** the dialog is dismissed and the user can choose to sign in with a valid username & password. 
-Once the requirement is met the user can login. Pressing cancel will reopen the Sign-Up/Sign-In dialog. 
+Once the requirement is met the user can login. Pressing cancel will reopen the _Sign-Up/Sign-In_ dialog. 
 
-**Sign-up:** a Create Account Dialog will appear. The user can either fill in the requirements of creating an account (having a valid username, password) or press cancel to return to the Sign-Up/Sign-In dialog. 
+**Sign-up:** a Create Account Dialog will appear. The user can either fill in the requirements of creating an account (having a valid username, password) or press cancel to return to the _Sign-Up/Sign-In_ dialog. 
