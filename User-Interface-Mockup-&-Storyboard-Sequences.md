@@ -1,4 +1,4 @@
-**** User Interface Layout
+# User Interface Layout
 
 **Figure 1.**
 
