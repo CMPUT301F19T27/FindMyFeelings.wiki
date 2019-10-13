@@ -31,4 +31,4 @@ Pressing cancel will dismiss the dialog.
 
 
 **Figure 4.**
-
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile_Map.PNG)
