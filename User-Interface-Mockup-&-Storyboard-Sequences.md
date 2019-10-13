@@ -32,3 +32,6 @@ Pressing cancel will dismiss the dialog.
 
 **Figure 4.**
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile_Map.PNG)
+
+**Figure 4.** Pressing `Profile` will bring the user to the profile activity. Pressing `Map Screen` will bring the user to 
+the Map Screen
