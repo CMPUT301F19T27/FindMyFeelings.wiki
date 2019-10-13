@@ -6,7 +6,7 @@
 
 ### Figure 1. Upon app startup the Sign-Up/Sign-In dialog appears over the Login Screen. 
 
-The user has two options: selecting **Sign-In** or **Sign-Up**.
+The user has two options:**Sign-In** or **Sign-Up**.
 
 **Sign-In:** the dialog is dismissed and the user can choose to sign in with a valid username & password. 
 Once the requirement is met the user can login. Pressing cancel will reopen the Sign-Up/Sign-In dialog. 
