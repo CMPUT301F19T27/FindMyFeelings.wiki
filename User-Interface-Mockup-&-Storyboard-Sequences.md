@@ -18,3 +18,9 @@ Once the requirement is met the user can login. Pressing cancel will reopen the 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/MyMood_FollowMood.PNG)
 
 **Figure 2.** After successfully logging in the user is shown a Home Screen of **My Moods**. The user may _toggle_ between **My Moods** and **Following Moods**. 
+
+
+**Figure 3.**
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Add_Mood.PNG)
+
+**Figure 3.** Pressing **+** will open a dialog. The dialog will allow the user to select a time & date and a Mood from a list of emoticons. Optionally the user may type a reason for the mood, attach a photograph, and post their location (IS LOCATION OPTIONAL?). 
