@@ -26,3 +26,5 @@ Once the requirement is met the user can login. Pressing cancel will reopen the 
 **Figure 3.** Pressing `+` will open a dialog. The dialog will allow the user to select a time & date and a Mood from a list of emoticons. 
 
 In addition (though not required), the user may type a reason for the mood, attach a photograph, and post their location (IS LOCATION OPTIONAL?). 
+
+Pressing cancel will dismiss the dialog.
