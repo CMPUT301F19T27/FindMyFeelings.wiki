@@ -30,3 +30,5 @@ In addition (though not required), the user may type a reason for the mood, atta
 Pressing cancel will dismiss the dialog.
 
 
+**Figure 4.**
+
