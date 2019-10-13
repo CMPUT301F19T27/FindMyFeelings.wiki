@@ -17,4 +17,4 @@ Once the requirement is met the user can login. Pressing cancel will reopen the 
 **Figure 2.**
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/MyMood_FollowMood.PNG)
 
-**Figure 2.** After successfully logging in the user is shown a Home Screen of My Moods. The user may _toggle_ between My Moods and Following Moods. 
+**Figure 2.** After successfully logging in the user is shown a Home Screen of **My Moods**. The user may _toggle_ between **My Moods **and **Following Moods**. 
