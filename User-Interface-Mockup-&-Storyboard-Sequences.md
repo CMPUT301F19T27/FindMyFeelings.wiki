@@ -1,9 +1,9 @@
 # User Interface Layout
 
 **Figure 1.**
-```
+
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/OnLaunch.PNG)
-```
+
 **Figure 1.** Upon app startup the Sign-Up/Sign-In dialog appears over the Login Screen. 
 
 The user has two options: **Sign-In** or **Sign-Up**.
