@@ -14,5 +14,5 @@
 
 Uplabs has created an app that uses a similar idea. They use different types of pins as markers to indicate different types of events.  
 
-**Figure 1**
+**Figure 1.**
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Geolocation_ref.png)
