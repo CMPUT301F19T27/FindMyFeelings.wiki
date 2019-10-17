@@ -10,6 +10,10 @@
 
 **User**: a person using the app
 
+**Profile Button**: sends user to profile page
+
+**Map Button**: sends user to map screen
+
 
 # References
 
