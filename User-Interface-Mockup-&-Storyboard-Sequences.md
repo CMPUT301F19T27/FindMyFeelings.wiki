@@ -1,5 +1,7 @@
 # User Interface Layout
 
+## MAY SUBJECT TO CHANGE
+
 **Figure 1.**
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/OnLaunch.PNG)
@@ -25,7 +27,7 @@ Once the requirement is met the user can login. Pressing cancel will reopen the 
 
 **Figure 3.** Pressing `+` will open a dialog. The dialog will allow the user to select a time & date and a Mood from a list of emoticons. 
 
-In addition (though not required), the user may type a reason for the mood, attach a photograph, and post their location (IS LOCATION OPTIONAL?). 
+In addition (though not required), the user may type a reason for the mood, attach a photograph, and post their location. 
 
 Pressing cancel will dismiss the dialog.
 
@@ -36,4 +38,10 @@ Pressing cancel will dismiss the dialog.
 **Figure 4.** Pressing `Profile` will bring the user to the profile activity. Pressing `Map Screen` will bring the user to 
 the Map Screen
 
+
+**Figure 5.**
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile_layout.PNG)
+
+**Figure 5.** Pressing `Requests Button` will open a fragment showing the user the a list of follower requests. The user has a choice of granting or denying access in viewing the user's mood events.
+Pressing `->` will allow the user to create a follow request. 
 
