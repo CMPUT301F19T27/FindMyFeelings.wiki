@@ -5,3 +5,5 @@ Let's say our user has already created an account and is about to login. The use
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene1.PNG)
 
 The user cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home**. 
+
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene2.PNG)
