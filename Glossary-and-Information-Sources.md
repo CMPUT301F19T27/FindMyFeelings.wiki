@@ -20,6 +20,12 @@ _Uplabs_ has created an app that uses a similar idea. They use different types o
 
 For more info visit: https://www.uplabs.com/posts/geolocation-app
 
+
+_Instagram_ has gave us inspiration to implement our own banner to cycle through the different pages. 
+
+**Figure 2.**
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Instagram%20banner.png)
+
 # License
 
 `MIT License`
