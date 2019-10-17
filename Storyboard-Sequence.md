@@ -5,9 +5,9 @@ Let's say our user has already created an account and is about to login. The use
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene1.PNG)
 
-The user cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home**. 
+The user cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home** and sleecting **My Moods**. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene2.PNG)
 
-The user cycles through all the pages: Taps `+` which opens a dialog allowing the user to add a Mood. The user selects Happy as his/her mood and leaves all other fields blank. 
+The user cycles through all the pages: Taps `+` which opens a dialog allowing the user to add a Mood. The user selects Happy as his/her mood and leaves all other fields blank. Happy displays in My Moods along with the date & time the mood was created. 
 
