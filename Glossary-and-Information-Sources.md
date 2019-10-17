@@ -13,7 +13,7 @@
 
 # References
 
-_Uplabs_ has created an app that uses a similar idea. They use different types of pins as markers to indicate different types of events. Each pin is then marked on a specified location controlled by the user.
+_Uplabs_ has created an app that uses a similar idea. They use different types of pins as markers to indicate different types of events. Each pin is then marked on a specified location controlled by the user (Figure 1.).
 
 **Figure 1.**
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Geolocation_ref.png)
@@ -21,7 +21,7 @@ _Uplabs_ has created an app that uses a similar idea. They use different types o
 For more info visit: https://www.uplabs.com/posts/geolocation-app
 
 
-_Instagram_ has gave us inspiration to implement our own banner to cycle through the different pages. 
+_Instagram_ has gave us inspiration to implement our own banner to cycle through the different pages (Figure 2.). 
 
 **Figure 2.**
 
