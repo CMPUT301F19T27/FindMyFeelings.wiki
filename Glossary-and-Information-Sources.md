@@ -17,4 +17,4 @@ Uplabs has created an app that uses a similar idea. They use different types of 
 **Figure 1.**
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Geolocation_ref.png)
 
-`For more info visit: https://www.uplabs.com/posts/geolocation-app`
+For more info visit: 'https://www.uplabs.com/posts/geolocation-app`
