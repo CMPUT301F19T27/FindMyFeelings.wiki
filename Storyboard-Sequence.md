@@ -1,1 +1,1 @@
-Here is a simple run through of our app.
+Here is a simple run through of our app!
