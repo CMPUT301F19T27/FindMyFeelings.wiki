@@ -25,7 +25,7 @@ _Uplabs_ has created an app that uses a similar idea. They use different types o
 For more info visit: https://www.uplabs.com/posts/geolocation-app
 
 
-_Instagram_ has gave us inspiration to implement our own banner to cycle through the different pages (Figure 2.). 
+_Instagram_ has gave us inspiration to implement our own banner(the bottom bar) to cycle through the different pages (Figure 2.). 
 
 **Figure 2.**
 
