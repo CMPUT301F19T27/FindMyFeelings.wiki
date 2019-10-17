@@ -45,3 +45,5 @@ the Map Screen
 **Figure 5.** Pressing `Requests Button` will open a fragment showing the user the a list of follower requests. The user has a choice of granting or denying access in viewing the user's mood events.
 Pressing `->` will allow the user to create a follow request. 
 
+**Figure 6.** Map Screen Layout
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Map_layout.PNG)
