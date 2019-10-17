@@ -10,6 +10,10 @@
 
 **User**: a person using the app
 
+# License
+
+**LICENSE**
+
 # References
 
 Uplabs has created an app that uses a similar idea. They use different types of pins as markers to indicate different types of events.  
