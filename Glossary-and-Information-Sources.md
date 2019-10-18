@@ -4,9 +4,17 @@
 
 **User**: a person using the app
 
-**Profile Button**: sends user to profile page
+**Profile**: sends user to profile page
 
-**Map Button**: sends user to map screen
+**Map**: sends user to map screen
+
+**My Moods**: shows the user all his/her's recent moods.
+
+**Following Moods**: shows the user the most recent mood of each follower.
+
+**Home**: returns user to My Mood history.
+
+
 
 
 # References
