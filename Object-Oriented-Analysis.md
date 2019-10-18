@@ -1,9 +1,9 @@
 ## SCREENS
 
 `Main Activity:`
-	- log in screen
-	- prompts the user to enter a username and password
-	- red "Sign up" textview at the bottom of the screen can be clicked to allow the user to create  a new account
+- log in screen
+- prompts the user to enter a username and password
+- red "Sign up" textview at the bottom of the screen can be clicked to allow the user to create  a new account
 
 
 `Create Account:`
