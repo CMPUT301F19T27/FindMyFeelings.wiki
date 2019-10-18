@@ -15,4 +15,5 @@ Taps `+` which opens a dialog allowing the user to add a Mood. The user selects 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene3.PNG)
 
 A little while later `Josh` has added Happy as well. 
+
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Friend_Josh.PNG)
