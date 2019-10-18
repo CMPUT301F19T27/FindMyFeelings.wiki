@@ -24,3 +24,5 @@ The `user` decides to add `Josh`. Tapping **Profile**, `->`, and then entering `
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene4.PNG)
 
 `Josh` checks his profile and notices he has one request. He notices it's from `user`and allows user to follow him. 
+
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Friend_Josh2.PNG)
