@@ -1,6 +1,6 @@
 ## Prototype 1
 
-### Login
+### __Login__
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/prototype_design/Login.png)
 
 ### Sign Up
