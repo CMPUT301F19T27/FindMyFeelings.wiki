@@ -34,6 +34,7 @@ _Instagram_ has gave us inspiration to implement our own banner(the bottom bar) 
 After observing _Snapchat's_ Find Friend's Feature, we have a better idea of how our Followers Moods might look geographically (Figure 3.).
 
 **Figure 3.**
+
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Snapchat%20Map.png)
 
 # License
