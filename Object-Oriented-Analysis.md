@@ -1,4 +1,4 @@
-##SCREENS
+## SCREENS
 
 Main Activity
 	-log in screen
@@ -41,7 +41,7 @@ RequestFragment:
 	-If a searched username is found this fragment allows the user to request to follow the username
 
 _______________________________________________________________________________________________
-##CLASSES
+## CLASSES
 
 UserAccount:
 	-has all information and data relating to the user's account
