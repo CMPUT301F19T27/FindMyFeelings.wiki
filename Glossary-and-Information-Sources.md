@@ -1,6 +1,6 @@
 # Glossary
 
-`**User**:` a person using the app
+**`User:`** a person using the app
 
 `**Profile**:` sends user to profile page
 
