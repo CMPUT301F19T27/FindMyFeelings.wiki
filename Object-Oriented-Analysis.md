@@ -1,80 +1,80 @@
 ## SCREENS
 
-Main Activity
-	-log in screen
-	-prompts the user to enter a username and password
-	-red "Sign up" textview at the bottom of the screen can be clicked to allow the user to create  a new account
+`Main Activity:`
+	- log in screen
+	- prompts the user to enter a username and password
+	- red "Sign up" textview at the bottom of the screen can be clicked to allow the user to create  a new account
 
 
-Create Account:
-	-sign up screen
-	-prompts the user to enter a unique username and any password to create  a new account
-	-red "Log in" textview at the bottom of the screen can be clicked to redirect users to main activity
+`Create Account:`
+	- Sign up screen
+	- Prompts the user to enter a unique username and any password to create  a new account
+	- Red "Log in" textview at the bottom of the screen can be clicked to redirect users to main activity
 
 
-MyMoodList:
-	-displays all of the user's moods in a MoodCustomList
-	-user can click FLOATING ACTION BUTTON or on a MoodEvent to enter the AddMoodFragment
-	-using a higlighing button system the user can select "my moods" or "following moods"
-	-if "following moods" is selected the list changes to current moods of following users in a FollowingMoodList
+`MyMoodList:`
+	- Displays all of the user's moods in a MoodCustomList
+	- User can click FLOATING ACTION BUTTON or on a MoodEvent to enter the AddMoodFragment
+	- Using a higlighing button system the user can select "my moods" or "following moods"
+	- If "following moods" is selected the list changes to current moods of following users in a FollowingMoodList
 
 
-Add Mood Fragment:
-	-Used for the addition, editing and deletion of any particular mood event
-	-For addition, all fields are blank save for "hints" and the user must fill in all mandatory fields before adding 
-	-For edit/delete, previous values of fields are shown and can be changed, user then clicks confirm or delete thereby editing or deleting the moodEvent
+`Add Mood Fragment:`
+	- Used for the addition, editing and deletion of any particular mood event
+	- For addition, all fields are blank save for "hints" and the user must fill in all mandatory fields before adding 
+	- For edit/delete, previous values of fields are shown and can be changed, user then clicks confirm or delete thereby editing or deleting the moodEvent
 
 
-Profile:
-	-Used to allow the user to view their social data ie: their username, people they're following, followers and follow requests
-	-user will also be able to log out using this page
+`Profile:`
+	- Used to allow the user to view their social data ie: their username, people they're following, followers and follow requests
+	- User will also be able to log out using this page
 
 
-ViewMap:
-	-When selected allows users to view the locations of their moods on a google map
-	-Button at the top of the screen allows user to swap between personal mood map and that of the most recent mood of the people they're following
+`ViewMap:`
+	- When selected allows users to view the locations of their moods on a google map
+	- Button at the top of the screen allows user to swap between personal mood map and that of the most recent mood of the people they're following
 
-FindPeopleFragment:
-	-Contains EditText search bar to allow user to search for a username of a person they may wish to follow
+`FindPeopleFragment:`
+	- Contains EditText search bar to allow user to search for a username of a person they may wish to follow
 
-RequestFragment:
-	-If a searched username is found this fragment allows the user to request to follow the username
+`RequestFragment:`
+	- If a searched username is found this fragment allows the user to request to follow the username
 
 _______________________________________________________________________________________________
 ## CLASSES
 
-UserAccount:
-	-has all information and data relating to the user's account
-	-includes moodList, followersList and followingList
+`UserAccount:`
+	- Has all information and data relating to the user's account
+	- Includes moodList, followersList and followingList
 
-Mood:
-	-A single mood event with all attributes and methods
-	-To be extended by each feeling(happy, sad, etc)
+`Mood:`
+	- A single mood event with all attributes and methods
+	- To be extended by each feeling(happy, sad, etc)
 
-MoodCustomList:
-	-contains username to differentiate based on identity
-	-contains mandatory attributes of mood event
+`MoodCustomList:`
+	- Contains username to differentiate based on identity
+	- Contains mandatory attributes of mood event
 
-FollowingMoodList:
-	-Contains current mood of each person the user is following
+`FollowingMoodList:`
+	- Contains current mood of each person the user is following
 
-CustomRequestList:
-	-Contains username of all people who have requested to follow the user
+`CustomRequestList:`
+	- Contains username of all people who have requested to follow the user
 	
-CustomFollowingList:
-	-Contains username of all people the user is currently following
+`CustomFollowingList:`
+	- Contains username of all people the user is currently following
 
-CustomFollowerList:
-	-Contains username of all people the user is currently following
+`CustomFollowerList:`
+	- Contains username of all people the user is currently following
 
-CustomFindPeopleList:
-	-Allows the user to search the username of a person
+`CustomFindPeopleList:`
+	- Allows the user to search the username of a person
 
-Following:
-	-contains username and current mood of a person the user follows
+`Following:`
+	- Contains username and current mood of a person the user follows
 
-Follower:
-	-contains username of a person who is following the user
+`Follower:`
+	- Contains username of a person who is following the user
 
 _______________________________________________________________________________________________
 
