@@ -2,15 +2,15 @@ Here is a simple run through of our app!
 Our actors for this story will be: `user & Josh`.
 
 Starting our app requires a valid username and password. 
-Let's say our user has already created an account and is about to login. The user enters his/her username and password and successfully logins. The user is then presented with the Home Screen. 
+Let's say our `user` has already created an account and is about to login. The `user` enters his/her username and password and successfully logins. The `user` is then presented with the Home Screen. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene1.PNG)
 
-The user cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home** and sleecting **My Moods**. _Notice how there are No Moods created yet._ 
+The `user` cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home** and sleecting **My Moods**. _Notice how there are No Moods created yet._ 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene2.PNG)
 
-Taps `+` which opens a dialog allowing the user to add a Mood. The user selects Happy as his/her mood and leaves all other fields blank (reason, photograph, location). Happy displays in My Moods along with the date & time the mood was created. 
+Taps `+` which opens a dialog allowing the `user` to add a Mood. The `user` selects Happy as his/her mood and leaves all other fields blank (reason, photograph, location). Happy displays in My Moods along with the date & time the mood was created. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene3.PNG)
 
@@ -26,3 +26,5 @@ The `user` decides to add `Josh`. Tapping **Profile**, `->`, and then entering `
 `Josh` checks his profile and notices he has one request. He notices it's from `user`and allows user to follow him. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Friend_Josh2.PNG)
+
+The `user` notices he is now following `Josh` on the profile page. The `user` taps **Home** sees his/her own Mood and taps **Following Moods** and notices `Josh's` Mood on the feed. 
