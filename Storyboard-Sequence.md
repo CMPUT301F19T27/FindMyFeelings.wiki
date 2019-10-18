@@ -17,3 +17,7 @@ Taps `+` which opens a dialog allowing the user to add a Mood. The user selects 
 A little while later `Josh` has added Happy as well. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Friend_Josh.PNG)
+
+
+The `user` decides to add `Josh`. Tapping **Profile**, `->`, and then entering `Josh's` username (Josh made his username Josh).
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene4.PNG)
