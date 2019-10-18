@@ -80,4 +80,6 @@ Following:
 Follower:
 	-contains username of a person who is following the user
 
+_______________________________________________________________________________________________
+
 ![UML](https://raw.githubusercontent.com/CMPUT301F19T27/FindMyFeelings/master/images/UML/UML.jpg)
