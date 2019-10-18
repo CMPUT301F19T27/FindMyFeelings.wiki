@@ -1,8 +1,4 @@
--Document your initial object-oriented analysis using a UML class diagram (or diagrams), focusing on the most important anticipated classes, interfaces, and relationships.
- 
--Add notes if the purpose of a class, interface, or relationship is likely not clear to an outsider. The diagram(s) will likely evolve.
-
-SCREENS:
+##SCREENS
 
 Main Activity
 	-log in screen
@@ -45,7 +41,7 @@ RequestFragment:
 	-If a searched username is found this fragment allows the user to request to follow the username
 
 _______________________________________________________________________________________________
-CLASSES:
+##CLASSES
 
 UserAccount:
 	-has all information and data relating to the user's account
