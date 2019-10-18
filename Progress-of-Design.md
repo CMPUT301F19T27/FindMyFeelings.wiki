@@ -1,10 +1,14 @@
 ## Prototype 1
 
-### `Login`
+```
+### Login
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/prototype_design/Login.png)
+```
 
+```
 ### Sign Up
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/prototype_design/Sign%20Up.png)
+```
 
 ### HomePage (displays users mood history)
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/prototype_design/Feed.png)
