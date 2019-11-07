@@ -42,6 +42,11 @@ After observing _Snapchat's_ Find Friend's Feature, we have a better idea of how
 
 For more info visit: https://support.snapchat.com/en-US/article/snap-map-about
 
+**Figure 4.**
+
+EMOTIONS REFERENCE GOES HERE
+
+
 # License
 
 `MIT License`
