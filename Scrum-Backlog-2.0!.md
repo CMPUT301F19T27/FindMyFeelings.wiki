@@ -6,6 +6,7 @@
 |1| I want a profile with a unique user name| i have a unique account to track my moods | High| Nevil   |In Progress|Oct 17 |<ul><li>-[ ] Profile</li></ul>|
 |2| I want to add a mood event to my mood history| i can keep track of my moods | High| Cameron|In Progress|Oct 17 |<ul><li>-[x] Mood Fragment</li> <li>-[x] Mood Class</li></ul>|
 |3| I want to edit a mood event| i can change details of a mood event if entered incorrectly| High| Josh|In Progress|Oct 17 |<ul><li>-[x] Mood Fragment</li> <li>-[x] Mood Class</li></ul>|
+|4| I want to delete a mood event| i can choose what moods my followers see| High| Ramy|In Progress|Oct 17 |<ul><li>-[x] Mood Fragment</li> <li>-[x] Mood Class</li></ul>|
 
 
 
