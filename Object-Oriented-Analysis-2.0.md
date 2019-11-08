@@ -2,13 +2,13 @@
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/UML/Use%20Case%20Diagram.PNG)
 
 
-The `Main Activity` controls the sign in process as well as registration for new users creating accounts. Upon Successful sign-in, the user can add a Mood using the floating action button calling the `Add Mood Fragment`. All moods are displayed through `MyMoodList` on the Homepage. 
+The `Main Activity` controls the sign in process. If a user needs to create a new account there is a sign-up button that leads to `SignupActivity` where users can register. Upon Successful sign-in, the user can add a Mood using the floating action button calling the `EventFragment`. All moods are displayed through `MoodCustomList` on the Homepage. 
 
 If a _location_ was added to the Mood upon Mood creation, `MapActivity` will display the Mood at the _location_ specified. The `Profile` tab allows the user to follow a user through the `FollowNewUserFragment` and accept follow requests through `RequestFragment`.
 
 
 
-## SCREENS
+## Activities & Fragments
 
 `Main Activity:`
 - log in screen
@@ -16,20 +16,20 @@ If a _location_ was added to the Mood upon Mood creation, `MapActivity` will dis
 - red "Sign up" textview at the bottom of the screen can be clicked to allow the user to create  a new account
 
 
-`Create Account:`
+`SignupActivity:`
 - Sign up screen
 - Prompts the user to enter a unique username and any password to create  a new account
 - Red "Log in" textview at the bottom of the screen can be clicked to redirect users to main activity
 
 
-`MyMoodList:`
+`MoodCustomList:`
 - Displays all of the user's moods in a MoodCustomList
 - User can click FLOATING ACTION BUTTON or on a MoodEvent to enter the AddMoodFragment
 - Using a higlighing button system the user can select "my moods" or "following moods"
 - If "following moods" is selected the list changes to current moods of following users in a FollowingMoodList
 
 
-`Add Mood Fragment:`
+`EventFragment:`
 - Used for the addition, editing and deletion of any particular mood event
 - For addition, all fields are blank save for "hints" and the user must fill in all mandatory fields before adding 
 - For edit/delete, previous values of fields are shown and can be changed, user then clicks confirm or delete thereby editing or deleting the moodEvent
