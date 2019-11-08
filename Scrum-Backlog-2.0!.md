@@ -8,6 +8,7 @@
 |3| I want to edit a mood event| i can change details of a mood event if entered incorrectly| High| Josh|In Progress|<ul><li>-[x] Mood Fragment</li> <li>-[x] Mood Class</li></ul>|
 |4| I want to delete a mood event| i can choose what moods my followers see| High| Ramy|In Progress|<ul><li>-[x] Mood Fragment</li> <li>-[x] Mood Class</li></ul>|
 |5| I want to view a given mood event| i can see all details of a mood event| Medium| Travis|In Progress |<ul><li>-[x] Mood Fragment</li></ul>|
+|6| I want to view my mood history list in sorted reverse chronological order| i can view my most recent moods first| High| Sandy|In Progress ||
 
 
 
