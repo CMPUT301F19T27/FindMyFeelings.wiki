@@ -46,7 +46,9 @@ For more info visit: https://support.snapchat.com/en-US/article/snap-map-about
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Emotions_ref.PNG)
 
-EMOTIONS REFERENCE GOES HERE
+JOSH'S SECTION***********************************************
+
+For more info visit: https://www.verywellmind.com/an-overview-of-the-types-of-emotions-4163976
 
 
 
