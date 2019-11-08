@@ -6,7 +6,8 @@
 **FIGURE 2.**
 *MOODLIST AND FOLLOWING MOODLIST SCREENS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/MoodList%20and%20Fragments2.0.png)
-*DESCRIPTION:* Upon a successful login the user is taken to the MoodList screen which displays all of the user's active(non-deleted) moods. The user has the option to switch back and forth between a list of their moods and a list of the most recent mood of all the users they currently follow. Upon clicking the 'Other's Mood' button it will become highlighted and the Listview will change as such. The user can use the 'Other's Mood' and 'My Mood' buttons at the top of the screen to switch between the two lists whenever they wish.
+*DESCRIPTION:* 
+Upon a successful login the user is taken to the MoodList screen which displays all of the user's active(non-deleted) moods. The user has the option to switch back and forth between a list of their moods and a list of the most recent mood of all the users they currently follow. Upon clicking the 'Other's Mood' button it will become highlighted and the Listview will change as such. The user can use the 'Other's Mood' and 'My Mood' buttons at the top of the screen to switch between the two lists whenever they wish.
 
 **FIGURE 3.**
 *MOODLIST FRAGMENTS*
