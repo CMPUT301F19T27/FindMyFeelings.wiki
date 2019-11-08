@@ -6,7 +6,7 @@ Let's say the `user` has already created an account and is about to login. The `
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Login:Signup2.0.png)
 
-The `user` cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home** and sleecting **My Moods**. _Notice how there are No Moods created yet._ 
+The `user` cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home** and selecting **My Moods**. _Notice how there are No Moods created yet._ 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene2.PNG)
 
