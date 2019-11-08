@@ -2,7 +2,7 @@
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/UML/Use%20Case%20Diagram.PNG)
 
 
-The `Main Activity` controls the sign in process. If a user needs to create a new account there is a sign-up button that leads to `SignupActivity` where users can register. Upon Successful sign-in, the user can add a Mood using the floating action button calling the `EventFragment`. All moods are displayed through `MoodCustomList` on the Homepage. 
+The `Main Activity` controls the sign in process. If a user needs to create a new account there is a sign-up button that leads to `SignupActivity` where users can register. Upon Successful sign-in, the user can add a Mood using the floating action button calling the `EventFragment`. All moods are displayed through `MoodCustomList` on the `HomepageActivity`. 
 
 If a _location_ was added to the Mood upon Mood creation, `MapActivity` will display the Mood at the _location_ specified. The `Profile` tab allows the user to follow a user through the `FollowNewUserFragment` and accept follow requests through `RequestFragment`.
 
