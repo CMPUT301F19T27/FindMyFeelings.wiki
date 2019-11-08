@@ -16,7 +16,7 @@
 
 | Priority      | User Story | So That...   | Risk        | Assigned To     | Status        |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:        |  :---:      |
-|9| I want consistent emo| I have a unique account to track my moods | High| Nevil   |In Progress||
+|9| I want consistent emo| I have a unique account to track my moods | Low| Cameron  |Completed|<ul><li>-[x]Emoticons drawn</li></ul>|
 
 
 
