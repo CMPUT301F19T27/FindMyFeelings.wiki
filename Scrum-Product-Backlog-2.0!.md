@@ -24,7 +24,9 @@
 |14| I want to view the most recent mood events of other participants I am granted to view| I can view the most recent mood of my following participants|High|Cameron/Nevil|<ul><li>-[ ] </li></ul>|
 
 
+## Sprint 3
 
+|15| I want to optionally attach my current location a mood event| I can get the location of each mood event|High|Sandy/Nevil|<ul><li>-[ ] </li></ul>|
 
 
 
