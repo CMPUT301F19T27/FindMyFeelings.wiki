@@ -14,5 +14,9 @@
 
 ## Sprint 2
 
+| Priority      | User Story | So That...   | Risk        | Assigned To     | Status        |  Finished   |
+|  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:        |  :---:      |
+|1| I want a profile with a unique user name| I have a unique account to track my moods | High| Nevil   |In Progress|<ul><li>-[ ] Profile</li></ul>|
+
 
 
