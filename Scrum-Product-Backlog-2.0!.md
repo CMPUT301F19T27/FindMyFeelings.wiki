@@ -14,8 +14,8 @@
 
 ## Sprint 2
 
-| Priority      | User Story | So That...   | Risk        | Assigned To     | Status        |  Finished   |
-|  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:        |  :---:      |
+| Priority      | User Story | So That...   | Risk        | Assigned To     |  Finished   |
+|  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
 |9| I want consistent emotes to distinguish emotional states| I can easily distinguish mood by images| Low| Cameron|<ul><li>-[x] Emotes</li></ul>|
 |10| I want to filter my mood history list by emotional state| I have a unique account to track my moods | Medium| Cameron |<ul><li>-[x] Filter</li></ul>|
 |11| I want to express a reason for each mood event| I can explain the reason for my mood | Low| Nevil|<ul><li>-[ ] </li></ul>|
