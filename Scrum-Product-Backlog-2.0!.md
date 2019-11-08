@@ -18,8 +18,7 @@
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:        |  :---       |
 |9| I want consistent emotes to distinguish emotional states| I can easily distinguish mood by images| Low| Cameron  |Completed|<ul><li>-[x] Emoticons drawn</li></ul>|
 |10| I want to filter my mood history list by emotional state| I have a unique account to track my moods | Medium| Cameron  |In Progress|<ul><li>-[x] Filter added</li></ul>|
-|11| I want to express a reason for each mood event| I can explain the reason for my mood | Low| Nevil  |Not Completed|<ul><li>-[ ] 3words or 20chars</li></ul>|
-|12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Sandy  |Not Completed|<ul><li>-[ ] firebase storage|
+
 
 
 
