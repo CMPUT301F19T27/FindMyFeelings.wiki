@@ -30,4 +30,5 @@ Upon a successful login the user is taken to the MoodList screen which displays 
 *DESCRIPTION:* After clicking the rightmost button on the bottom navigation bar the user will be directed to their Profile page. Originally this screen will display the user's profile picture, username, number of followers, the number of users they're following as well as a list displaying the users they are currently following. The user can change this Listview to display their followers by clicking the button that contains their number of followers and can switch back by clicking the button that contains the number of users they're following. The Logout button in the top right can also be pressed at any time to log the user out and return them to the Login screen.
 
 **FIGURE 6**
+**PROFILE SCREEN AND FRAGMENTS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Fragments%202.0.png)
