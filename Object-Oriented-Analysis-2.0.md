@@ -4,9 +4,7 @@
 
 The `Main Activity` controls the sign in process as well as registration for new users creating accounts. Upon Successful sign-in, the user can add a Mood using the floating action button calling the `Add Mood Fragment`. All moods are displayed through `MyMoodList` on the Homepage. 
 
-If a _location_ was added to the Mood upon Mood creation, `ViewMap` will display the Mood at the _location_ specified. The 
-
-`Profile` tab allows the user to follow a user through the `FollowNewUserFragment` and accept follow requests through `RequestFragment`.
+If a _location_ was added to the Mood upon Mood creation, `MapActivity` will display the Mood at the _location_ specified. The `Profile` tab allows the user to follow a user through the `FollowNewUserFragment` and accept follow requests through `RequestFragment`.
 
 
 
@@ -37,16 +35,16 @@ If a _location_ was added to the Mood upon Mood creation, `ViewMap` will display
 - For edit/delete, previous values of fields are shown and can be changed, user then clicks confirm or delete thereby editing or deleting the moodEvent
 
 
-`Profile:`
+`ProfileActivity:`
 - Used to allow the user to view their social data ie: their username, people they're following, followers and follow requests
 - User will also be able to log out using this page
 
 
-`ViewMap:`
+`MapActivity:`
 - When selected allows users to view the locations of their moods on a google map
 - Button at the top of the screen allows user to swap between personal mood map and that of the most recent mood of the people they're following
 
-`FindPeopleFragment:`
+`FollowNewUserFragment:`
 - Contains EditText search bar to allow user to search for a username of a person they may wish to follow
 
 `RequestFragment:`
@@ -73,7 +71,7 @@ ________________________________________________________________________________
 `CustomRequestList:`
 - Contains username of all people who have requested to follow the user
 	
-`CustomFollowingList:`
+`FollowCustomList:`
 - Contains username of all people the user is currently following
 
 `CustomFollowerList:`
