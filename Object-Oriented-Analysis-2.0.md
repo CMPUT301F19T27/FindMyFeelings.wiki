@@ -10,6 +10,8 @@ If a _location_ was added to the Mood upon Mood creation, `ViewMap` will display
 
 
 
+## SCREENS
+
 `Main Activity:`
 - log in screen
 - prompts the user to enter a username and password
@@ -49,3 +51,39 @@ If a _location_ was added to the Mood upon Mood creation, `ViewMap` will display
 
 `RequestFragment:`
 - If a searched username is found this fragment allows the user to request to follow the username
+
+_______________________________________________________________________________________________
+## CLASSES
+
+`UserAccount:`
+- Has all information and data relating to the user's account
+- Includes moodList, followersList and followingList
+
+`Mood:`
+- A single mood event with all attributes and methods
+- To be extended by each feeling(happy, sad, etc)
+
+`MoodCustomList:`
+- Contains username to differentiate based on identity
+- Contains mandatory attributes of mood event
+
+`FollowingMoodList:`
+- Contains current mood of each person the user is following
+
+`CustomRequestList:`
+- Contains username of all people who have requested to follow the user
+	
+`CustomFollowingList:`
+- Contains username of all people the user is currently following
+
+`CustomFollowerList:`
+- Contains username of all people the user is currently following
+
+`CustomFindPeopleList:`
+- Allows the user to search the username of a person
+
+`Following:`
+- Contains username and current mood of a person the user follows
+
+`Follower:`
+- Contains username of a person who is following the user
