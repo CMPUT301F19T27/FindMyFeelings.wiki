@@ -10,7 +10,7 @@
 |5| I want to view a given mood event| I can see all details of a mood event| Medium| Travis|<ul><li>-[x] </li></ul>|
 |6| I want to view my mood history list in sorted reverse chronological order| I can view my most recent moods first| High| Sandy ||
 |7| I want to follow another participant| I can view their most recent mood event| Medium| Cameron|<ul><li>-[x] </li></ul>|
-|8| I want to grant another participant to follow my recent mood| Other participants can view my most recent mood| Medium| Nevil|
+|8| I want to grant another participant to follow my recent mood| Other participants can view my most recent mood| Medium| Nevil|<ul><li>-[x] </li></ul>|
 
 ## Sprint 2
 
