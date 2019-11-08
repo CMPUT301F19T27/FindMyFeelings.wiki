@@ -16,7 +16,7 @@ The `user` is able to filter by Moods. the `user` Taps `+` which opens a dialog 
 
 A little while later `Josh` has added Happy as well. 
 
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Friend_Josh.PNG)
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/scene4_new.PNG)
 
 
 The `user` decides to add `Josh`. Tapping **Profile**, `->`, and then entering `Josh's` username (`Josh` made his username "Josh").
