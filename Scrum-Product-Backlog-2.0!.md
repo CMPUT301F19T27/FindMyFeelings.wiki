@@ -4,7 +4,7 @@
 | Priority      | User Story | So That...   | Risk        | Assigned To     |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
 |1| I want a profile with a unique user name| I have a unique account to track my moods | High| Nevil |<ul><li>-[x] </li></ul>|
-|2| I want to add a mood event to my mood history| I can keep track of my moods | High| Cameron|<ul><li>-[x]</li></ul>|
+|2| I want to add a mood event to my mood history| I can keep track of my moods | High| Cameron|<ul><li>-[x] </li></ul>|
 |3| I want to edit a mood event| I can change details of a mood event if entered incorrectly| High| Josh|<ul><li>-[x] Mood Fragment</li> <li>-[x] Mood Class</li></ul>|
 |4| I want to delete a mood event| I can choose what moods my followers see| High| Ramy|<ul><li>-[x] Mood Fragment</li> <li>-[x] Mood Class</li></ul>|
 |5| I want to view a given mood event| I can see all details of a mood event| Medium| Travis|<ul><li>-[x] Mood Fragment</li></ul>|
