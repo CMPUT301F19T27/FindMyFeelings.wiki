@@ -19,7 +19,7 @@
 |9| I want consistent emotes to distinguish emotional states| I can easily distinguish mood by images| Low| Cameron  |Completed|<ul><li>-[x] Emotes</li></ul>|
 |10| I want to filter my mood history list by emotional state| I have a unique account to track my moods | Medium| Cameron  |In Progress|<ul><li>-[x] Filter</li></ul>|
 |11| I want to express a reason for each mood event| I can explain the reason for my mood | Low| Nevil|Not Completed|<ul><li>-[ ] </li></ul>|
-|12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Sandy|Not Completed|<ul><li>-[ ] fb storage|
+|12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Sandy|Not Completed|<ul><li>-[ ] fbstorage|
 |13| I want to specify the situation| My followers know my social situation| Low| Sandy|Not Completed|<ul><li>-[ ] alone/|
 
 
