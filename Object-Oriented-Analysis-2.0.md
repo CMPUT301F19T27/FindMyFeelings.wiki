@@ -57,7 +57,7 @@ If a _location_ was added to the Mood upon Mood creation, `MapActivity` will dis
 _______________________________________________________________________________________________
 ## CLASSES
 
-`UserAccount:`
+`User:`
 - Has all information and data relating to the user's account
 - Includes moodList, followersList and followingList
 
@@ -69,23 +69,11 @@ ________________________________________________________________________________
 - Contains username to differentiate based on identity
 - Contains mandatory attributes of mood event
 
-`FollowingMoodList:`
-- Contains current mood of each person the user is following
-
-`CustomRequestList:`
-- Contains username of all people who have requested to follow the user
-	
 `FollowCustomList:`
 - Contains username of all people the user is currently following
 
-`CustomFollowerList:`
-- Contains username of all people the user is currently following
-
-`CustomFindPeopleList:`
+`SearchCustomList:`
 - Allows the user to search the username of a person
 
-`Following:`
-- Contains username and current mood of a person the user follows
-
-`Follower:`
+`FollowUser:`
 - Contains username of a person who is following the user
