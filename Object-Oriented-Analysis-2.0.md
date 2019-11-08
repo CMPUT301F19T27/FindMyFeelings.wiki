@@ -34,6 +34,10 @@ If a _location_ was added to the Mood upon Mood creation, `MapActivity` will dis
 - For addition, all fields are blank save for "hints" and the user must fill in all mandatory fields before adding 
 - For edit/delete, previous values of fields are shown and can be changed, user then clicks confirm or delete thereby editing or deleting the moodEvent
 
+`HomepageActivity:`
+- Displays user's Moods through "My Moods" feed
+- Displays follower's Moods through "Other Moods" feed
+
 
 `ProfileActivity:`
 - Used to allow the user to view their social data ie: their username, people they're following, followers and follow requests
