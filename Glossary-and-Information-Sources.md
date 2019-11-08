@@ -46,7 +46,9 @@ For more info visit: https://support.snapchat.com/en-US/article/snap-map-about
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Emotions_ref.PNG)
 
-The attached link is an article that we based our decision on what 'mood type' options to give our user. In essence the article explains that in 1970 psychologist Paul Eckman described anger, disgust, happiness, sadness, fear(scared), and surprise as the six emotions that are felt by evey culture.
+The attached link is an article that we based our decision on what 'mood type' options to give our user. In essence the article explains that in 1970 psychologist Paul Eckman described anger, disgust, happiness, sadness, fear(scared), and surprise as the six emotions that are felt universally across every culture, religion, and way of life. The reason we felt that this list was suitable was that we want to be able to push this app worldwide to create a large user-base where no user will feel underrepresented. The fact that these six emotions are experienced universally allows us to not be pigeon-holed to one specific 'niche' market like many unsuccessful apps are.
+
+Eckman later extended his list of emotions to include other, less easily recognizable, emotional states. However, we have decided to stick to the original list of six as to not overload our users with a plethora of other options that are not necessarily as fulfilling. We felt as though 5-6 different options allows us to have the ability to represent our users' daily lives while not giving them too many options to have to choose from.  
 
 For more info visit: https://www.verywellmind.com/an-overview-of-the-types-of-emotions-4163976
 
