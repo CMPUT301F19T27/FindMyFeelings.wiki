@@ -12,7 +12,7 @@ The `user` cycles through all the pages: Tapping **Following Moods** , **Profile
 
 Taps `+` which opens a dialog allowing the `user` to add a Mood. The `user` selects Happy as his/her mood and leaves all other fields blank (reason, photograph, location). Happy displays in My Moods along with the date & time the mood was created. 
 
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene3.PNG)
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene5.PNG)
 
 A little while later `Josh` has added Happy as well. 
 
