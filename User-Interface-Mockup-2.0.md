@@ -39,10 +39,14 @@ The **Filter Fragment** is accessible in both Listviews through the button in th
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile2.0.png)
 
 
-*DESCRIPTION:* After clicking the rightmost button on the bottom navigation bar the user will be directed to their **Profile** page. Originally this screen will display the user's _profile picture_, _username_, number of _followers_, the number of users they're _following_ as well as a list displaying the users they are currently following. The user can change this Listview to display their followers by clicking the button that contains their number of followers and can switch back by clicking the button that contains the number of users they're following. The Logout button in the top right can also be pressed at any time to log the user out and return them to the Login screen.
+*DESCRIPTION:* After clicking the rightmost button on the bottom navigation bar the user will be directed to their **Profile** page. Originally this screen will display the user's _profile picture_, _username_, number of _followers_, the number of users they're _following_ as well as a list displaying the users they are currently following. 
+
+The user can change this Listview to display their followers by clicking the button that displays their number of _followers_ and can switch back by clicking the button that contains the number of users they're _following_. The `Logout` button in the top right can also be pressed at any time to log the user out and return them to the **Login** screen.
 
 **FIGURE 6.**
 *PROFILE SCREEN AND FRAGMENTS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Fragments%202.0.png)
 
-*DESCRIPTION:* From the Profile screen the user also has access to two Fragments. The Requests Fragment is accessible from the 'Requests' button in the upper right side of the screen. This screen displays a listview of users that have requested to follow the user, each request has the option to be accepted upon being clicked. The Search Fragment is accessible from the '+' floating action button in the bottom right of the screen. This Fragment contains an EditText that allows the user to Search for other users whom they may wish to follow. Upon clicking on a desired profile the user can click 'OK' to send the follow request or cancel to abort.
+*DESCRIPTION:* From the **Profile** screen the user also has access to two Fragments. The **Requests** Fragment is accessible from the `Requests` button in the upper right side of the screen. This screen displays a listview of users that have requested to follow the user, each request has the option to be accepted upon being clicked. 
+
+The **Search** Fragment is accessible from the `+` floating action button in the bottom right of the screen. This Fragment contains an EditText that allows the user to _Search_ for other users whom they may wish to follow. Upon clicking on a desired profile the user can click `OK` to send the follow request or `CANCEL` to abort.
