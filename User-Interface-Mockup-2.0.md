@@ -41,7 +41,9 @@ The **Filter Fragment** is accessible in both Listviews through the button in th
 
 *DESCRIPTION:* After clicking the rightmost button on the bottom navigation bar the user will be directed to their **Profile** page. Originally this screen will display the user's _profile picture_, _username_, number of _followers_, the number of users they're _following_ as well as a list displaying the users they are currently following. 
 
-The user can change this Listview to display their followers by clicking the button that displays their number of _followers_ and can switch back by clicking the button that contains the number of users they're _following_. The `Logout` button in the top right can also be pressed at any time to log the user out and return them to the **Login** screen.
+The user can change this Listview to display their followers by clicking the button that displays their number of _followers_ and can switch back by clicking the button that contains the number of users they're _following_. 
+
+The `Logout` button in the top right can also be pressed at any time to log the user out and return them to the **Login** screen.
 
 **FIGURE 6.**
 *PROFILE SCREEN AND FRAGMENTS*
