@@ -46,7 +46,7 @@ For more info visit: https://support.snapchat.com/en-US/article/snap-map-about
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/Glossary_images/Emotions_ref.PNG)
 
-JOSH'S SECTION***********************************************
+The attached link is an article that we based our decision on what 'mood type' options to give our user. In essence the article explains that in 1970 psychologist Paul Eckman described anger, disgust, happiness, sadness, fear(scared), and surprise as the six emotions that are felt by evey culture.
 
 For more info visit: https://www.verywellmind.com/an-overview-of-the-types-of-emotions-4163976
 
