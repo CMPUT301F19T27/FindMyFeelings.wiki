@@ -4,7 +4,9 @@
 
 The `Main Activity` controls the sign in process as well as registration for new users creating accounts. Upon Successful sign-in, the user can add a Mood using the floating action button calling the `Add Mood Fragment`. All moods are displayed through `MyMoodList` on the Homepage. 
 
-If a _location_ was added to the Mood upon Mood creation, `ViewMap' will display the Mood at the _location_ specified. The `Profile` tab allows the user to follow a user through the `FollowNewUserFragment` and accept follow requests through `RequestFragment`.
+If a _location_ was added to the Mood upon Mood creation, `ViewMap' will display the Mood at the _location_ specified. The 
+
+`Profile` tab allows the user to follow a user through the `FollowNewUserFragment` and accept follow requests through `RequestFragment`.
 
 
 
