@@ -4,7 +4,7 @@ Our actors for this story will be: `user & Josh`.
 Starting our app requires a valid username and password. 
 Let's say our `user` has already created an account and is about to login. The `user` enters his/her username and password and successfully logins. The `user` is then presented with the Home Screen. 
 
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Login:Signup2.0.png)
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Login:Signup2.0.png)
 
 The `user` cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home** and sleecting **My Moods**. _Notice how there are No Moods created yet._ 
 
