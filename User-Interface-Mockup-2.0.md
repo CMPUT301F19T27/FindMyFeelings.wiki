@@ -14,7 +14,11 @@ Upon a successful login the user is taken to the MoodList screen which displays 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/ListSwitch2.0.png)
 *DESCRIPTION:* The user also has access to two fragments from the moodlist screen. The 'Add/Edit Event' Fragment can be accessed from the 'My Moods' Listview through the floating '+' action button in the bottom right corner to add a new Mood Event or through clicking on an existing Mood Event in order to edit/delete it. The Filter Fragment is accessible in both Listviews through the button in the top right corner of the screen. This Fragment allows the user to create a filter so as to only see moods of a certain type in the ListView, this fragment has clickable emoticons that allow the user to select the desired filter as well as a 'Remove Filters' button.
 
+**FIGURE 4**
+*BOTTOM NAVIGATION BAR*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Bottom%20Nav%20Bar%202.0.png)
+*DESCRIPTION:*
+At the bottom of every screen in the app there exists a bottom navigation bar. This bar shows which screen the user is currently accessing by highlighting the screen's respective button in red and also allows the user to move to either of the other 2 screens at any time simply by clicking the desired screen's corresponding button. Any time an unhighlighted button is clicked it becomes highlighted and the user is directed to the desired screen.
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile2.0.png)
 
