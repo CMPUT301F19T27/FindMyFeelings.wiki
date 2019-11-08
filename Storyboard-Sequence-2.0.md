@@ -19,18 +19,18 @@ A little while later `john` has added Happy as well.
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene4_new.PNG)
 
 
-The `user` decides to add `Josh`. Tapping **Profile**, `->`, and then entering `Josh's` username (`Josh` made his username "Josh").
+The `user` decides to add `john`. Tapping **Profile**, `->`, and then entering `john's` username (`john` made his username "john").
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene5_new.PNG)
 
-`Josh` checks his profile and notices he has one request. He notices it's from `user`and allows user to follow him. 
+`john` checks his profile and notices he has one request. He notices it's from `user`and allows user to follow him. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene6_new.PNG)
 
-The `user` notices he is now following `Josh` on the profile page. The `user` taps **Home** sees his/her own Mood and taps **Following Moods** and notices `Josh's` Mood on the feed. 
+The `user` notices he is now following `john` on the profile page. The `user` taps **Home** sees his/her own Mood and taps **Following Moods** and notices `john's` Mood on the feed. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene7_new.PNG)
 
-Finally the `user`taps the **Map Screen** viewing his/her own Mood on the Map. Next tapping Following Map and sees `Josh's` Mood on another map. 
+Finally the `user`taps the **Map Screen** viewing his/her own Mood on the Map. Next tapping Following Map and sees `john's` Mood on another map. 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene6.PNG)
