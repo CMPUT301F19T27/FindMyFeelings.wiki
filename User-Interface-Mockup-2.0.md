@@ -1,17 +1,17 @@
 **FIGURE 1.** 
 *LOGIN AND SIGNUP SCREENS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Login:Signup2.0.png)
-*DESCRIPTION: Upon opening the app the user is brought to the Login screen where they are prompted to enter a valid username/password combination. Should the user not yet have an account they can click the red "Sign Up" text and be re-directed to a Sign-Up screen that registers a new account for the user. The user can switch back and forth between these screens indefinitely until they become logged in. Should the user be currently logged in the app will skip this step taking the user directly to Figure 2
+*DESCRIPTION:* Upon opening the app the user is brought to the Login screen where they are prompted to enter a valid username/password combination. Should the user not yet have an account they can click the red "Sign Up" text and be re-directed to a Sign-Up screen that registers a new account for the user. The user can switch back and forth between these screens indefinitely until they become logged in. Should the user be currently logged in the app will skip this step taking the user directly to Figure 2
 
 **FIGURE 2.**
 *MOODLIST AND FOLLOWING MOODLIST SCREENS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/MoodList%20and%20Fragments2.0.png)
-*DESCRIPTION: Upon a successful login the user is taken to the MoodList screen which displays all of the user's active(non-deleted) moods. The user has the option to switch back and forth between a list of their moods and a list of the most recent mood of all the users they currently follow. Upon clicking the 'Other's Mood' button it will become highlighted and the Listview will change as such. The user can use the 'Other's Mood' and 'My Mood' buttons at the top of the screen to switch between the two lists whenever they wish.
+*DESCRIPTION:* Upon a successful login the user is taken to the MoodList screen which displays all of the user's active(non-deleted) moods. The user has the option to switch back and forth between a list of their moods and a list of the most recent mood of all the users they currently follow. Upon clicking the 'Other's Mood' button it will become highlighted and the Listview will change as such. The user can use the 'Other's Mood' and 'My Mood' buttons at the top of the screen to switch between the two lists whenever they wish.
 
 **FIGURE 3.**
 *MOODLIST FRAGMENTS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/ListSwitch2.0.png)
-*DESCRIPTION: The user also has access to two fragments from the moodlist screen. The 'Add/Edit Event' Fragment can be accessed from the 'My Moods' Listview through the floating '+' action button in the bottom right corner to add a new Mood Event or through clicking on an existing Mood Event in order to edit/delete it. The Filter Fragment is accessible in both Listviews through the button in the top right corner of the screen. This Fragment allows the user to create a filter so as to only see moods of a certain type in the ListView, this fragment has clickable emoticons that allow the user to select the desired filter as well as a 'Remove Filters' button.
+*DESCRIPTION:* The user also has access to two fragments from the moodlist screen. The 'Add/Edit Event' Fragment can be accessed from the 'My Moods' Listview through the floating '+' action button in the bottom right corner to add a new Mood Event or through clicking on an existing Mood Event in order to edit/delete it. The Filter Fragment is accessible in both Listviews through the button in the top right corner of the screen. This Fragment allows the user to create a filter so as to only see moods of a certain type in the ListView, this fragment has clickable emoticons that allow the user to select the desired filter as well as a 'Remove Filters' button.
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Bottom%20Nav%20Bar%202.0.png)
 
