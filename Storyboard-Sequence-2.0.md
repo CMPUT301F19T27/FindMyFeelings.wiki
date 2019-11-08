@@ -33,4 +33,4 @@ The `user` notices he is now following `john` on the profile page. The `user` ta
 
 Finally the `user`taps the **Map Screen** viewing his/her own Mood on the Map. Next tapping Following Map and sees `john's` Mood on another map. 
 
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene6.PNG)
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene8_new.PNG)
