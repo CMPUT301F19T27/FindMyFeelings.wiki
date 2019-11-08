@@ -28,7 +28,7 @@
 | Priority      | User Story | So That...   | Risk        | Assigned To     |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
 |15| I want to optionally attach my current location a mood event| I can get the location of each mood event|High|Sandy/Nevil|<ul><li>-[ ] </li></ul>|
-|16| I want to see a map of the mood events| I can keep track of my mood in each location|Medium|N/A|<ul><li>-[ ] </li></ul>|
+|16| I want to see a map of the mood events| I can keep track of my mood in each location|Medium|Sandy|<ul><li>-[x] </li></ul>|
 |17| I want to see a map of the mood events of the participants I am following| I can keep track of my participants moods in each location|Medium|N/A|<ul><li>-[ ] </li></ul>|
 
 
