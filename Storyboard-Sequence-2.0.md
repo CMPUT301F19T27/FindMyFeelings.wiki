@@ -25,7 +25,7 @@ The `user` decides to add `Josh`. Tapping **Profile**, `->`, and then entering `
 
 `Josh` checks his profile and notices he has one request. He notices it's from `user`and allows user to follow him. 
 
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Friend_Josh2.PNG)
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene6_new.PNG)
 
 The `user` notices he is now following `Josh` on the profile page. The `user` taps **Home** sees his/her own Mood and taps **Following Moods** and notices `Josh's` Mood on the feed. 
 
