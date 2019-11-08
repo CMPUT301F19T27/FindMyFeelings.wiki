@@ -32,3 +32,4 @@ Upon a successful login the user is taken to the MoodList screen which displays 
 **FIGURE 6**
 **PROFILE SCREEN AND FRAGMENTS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Fragments%202.0.png)
+*DESCRIPTION:* From the Profile screen the user also has access to two Fragments. The Requests Fragment is accessible from the 'Requests' button in the upper right side of the screen. This screen displays a listview of users that have requested to follow the user, each request has the option to be accepted upon being clicked. The Search Fragment is accessible from the '+' floating action button in the bottom right of the screen. This Fragment contains an EditText that allows the user to Search for 
