@@ -7,7 +7,7 @@
 |2| I want to add a mood event to my mood history| I can keep track of my moods | High| Cameron|<ul><li>-[x] </li></ul>|
 |3| I want to edit a mood event| I can change details of a mood event if entered incorrectly| High| Josh|<ul><li>-[x] </li> </ul>|
 |4| I want to delete a mood event| I can choose what moods my followers see| High| Ramy|<ul><li>-[x] </li>|
-|5| I want to view a given mood event| I can see all details of a mood event| Medium| Travis|<ul><li>-[x] Mood Fragment</li></ul>|
+|5| I want to view a given mood event| I can see all details of a mood event| Medium| Travis|<ul><li>-[x] </li></ul>|
 |6| I want to view my mood history list in sorted reverse chronological order| I can view my most recent moods first| High| Sandy ||
 |7| I want to follow another participant| I can view their most recent mood event| Medium| Cameron|<ul><li>-[x] </li></ul>|
 |8| I want to grant another participant to follow my recent mood| Other participants can view my most recent mood| Medium| Nevil|
