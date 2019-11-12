@@ -20,7 +20,7 @@
 |10| I want to filter my mood history list by emotional state| I have a unique account to track my moods | Medium| Cameron |<ul><li>-[x] Filter</li> <li>-[x] Working</li></ul>|
 |11| I want to express a reason for each mood event| I can explain the reason for my mood | Low| Nevil|<ul><li>-[x] </li></ul>|
 |12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Sandy|<ul><li> -[ ] </li></ul>|
-|13| I want to specify the social situation: alone, with one other person, with two to several people, or with a crowd| My followers know my social situation| Low| Ramy|<ul><li>-[x] </li></ul>|
+|13| I want to specify the social situation: alone, with one other person, with two to several people, or with a crowd| My followers know my social situation| Low| Ramy|<ul><li>-[ ] </li></ul>|
 |14| I want to view the most recent mood events of other participants I am granted to view| I can view the most recent mood of my following participants|High|Cameron/Nevil|<ul><li>-[x] </li></ul>|
 
 
