@@ -8,7 +8,7 @@ Let's say the `user` has already created an account and is about to login. The `
 
 The `user` cycles through all the pages: Tapping **Following Moods** , **Profile**, **Map Screen**, finally returning to the **Home** and selecting **My Moods**. _Notice how there are No Moods created yet._ 
 
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene2.PNG)
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/storyboard_images/Scene2_new.PNG)
 
 The `user` is able to filter by Moods. the `user` Taps `+` which opens a dialog allowing the `user` to add a Mood. The `user` selects Happy as his/her mood and leaves all other fields blank (reason, photograph, location). Happy displays in My Moods along with inputted date & time at the creation of the mood. 
 
