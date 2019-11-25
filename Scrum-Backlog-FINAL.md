@@ -26,7 +26,7 @@
 ## Sprint 3
 | Priority      | User Story | So That...   | Risk        | Assigned To     |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
-|12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Sandy|<ul><li> -[ ] </li></ul>|
+|12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Sandy|<ul><li> -[x] </li></ul>|
 |13| I want to specify the social situation: alone, with one other person, with two to several people, or with a crowd| My followers know my social situation| Low| Ramy|<ul><li>-[x] </li></ul>|
 |14| I want to view the most recent mood events of other participants I am granted to view| I can view the most recent mood of my following participants|High|Cameron/Nevil|<ul><li>-[x] </li></ul>|
 |15| I want to optionally attach my current location a mood event| I can get the location of each mood event|High|Sandy/Nevil|<ul><li>-[x] </li></ul>|
