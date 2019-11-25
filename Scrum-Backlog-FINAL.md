@@ -3,12 +3,12 @@
 
 | Priority      | User Story | So That...   | Risk        | Completed By    |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
-|1| I want a profile with a unique user name| I have a unique account to track my moods | High| Josh |<ul><li>-[x] </li></ul>|
-|2| I want to add a mood event to my mood history| I can keep track of my moods | High| Cameron|<ul><li>-[x] </li></ul>|
-|3| I want to edit a mood event| I can change details of a mood event if entered incorrectly| High| Josh|<ul><li>-[x] </li> </ul>|
+|1| I want a profile with a unique user name| I have a unique account to track my moods | High| Cameron |<ul><li>-[x] </li></ul>|
+|2| I want to add a mood event to my mood history| I can keep track of my moods | High| Josh|<ul><li>-[x] </li></ul>|
+|3| I want to edit a mood event| I can change details of a mood event if entered incorrectly| High| Ramy|<ul><li>-[x] </li> </ul>|
 |4| I want to delete a mood event| I can choose what moods my followers see| High| Ramy|<ul><li>-[x] </li>|
 |5| I want to view a given mood event| I can see all details of a mood event| Medium| Nevil|<ul><li>-[x] </li></ul>|
-|6| I want to view my mood history list in sorted reverse chronological order| I can view my most recent moods first| High| Nevil |<ul><li>-[x] </li></ul>|
+|6| I want to view my mood history list in sorted reverse chronological order| I can view my most recent moods first| High| Sandy |<ul><li>-[x] </li></ul>|
 
 
 ## Sprint 2
@@ -27,7 +27,7 @@
 | Priority      | User Story | So That...   | Risk        | Completed By    |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
 |12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Cameron|<ul><li> -[x] </li></ul>|
-|13| I want to specify the social situation: alone, with one other person, with two to several people, or with a crowd| My followers know my social situation| Low| Nevil|<ul><li>-[x] </li></ul>|
+|13| I want to specify the social situation: alone, with one other person, with two to several people, or with a crowd| My followers know my social situation| Low| Nevil/Josh|<ul><li>-[x] </li></ul>|
 |14| I want to view the most recent mood events of other participants I am granted to view| I can view the most recent mood of my following participants|High|Cameron/Nevil/Josh|<ul><li>-[x] </li></ul>|
 |15| I want to optionally attach my current location to a mood event| I can get the location of each mood event|High|Sandy/Nevil|<ul><li>-[x] </li></ul>|
 |16| I want to see a map of the mood events| I can keep track of my mood in each location|Medium|Sandy/Nevil|<ul><li>-[x] </li></ul>|
