@@ -1,7 +1,7 @@
 
 ## Sprint 1
 
-| Priority      | User Story | So That...   | Risk        | Assigned To     |  Finished   |
+| Priority      | User Story | So That...   | Risk        | Completed By    |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
 |1| I want a profile with a unique user name| I have a unique account to track my moods | High| Nevil |<ul><li>-[x] </li></ul>|
 |2| I want to add a mood event to my mood history| I can keep track of my moods | High| Cameron|<ul><li>-[x] </li></ul>|
@@ -13,7 +13,7 @@
 
 ## Sprint 2
 
-| Priority      | User Story | So That...   | Risk        | Assigned To     |  Finished   |
+| Priority      | User Story | So That...   | Risk        | Completed By    |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
 |7| I want to follow another participant| I can view their most recent mood event| Medium| Cameron|<ul><li>-[x] </li></ul>|
 |8| I want to grant another participant to follow my recent mood| Other participants can view my most recent mood | Medium| Nevil|<ul><li>-[x] </li></ul>|
@@ -24,7 +24,7 @@
 
 
 ## Sprint 3
-| Priority      | User Story | So That...   | Risk        | Assigned To     |  Finished   |
+| Priority      | User Story | So That...   | Risk        | Completed By    |  Finished   |
 |  :---:        |  :---:     |  :---:       |  :---:      |    :---:        |  :---:      |
 |12| I want to express a reason using a photograph| I can easily distinguish the reason for my mood | Low| Sandy|<ul><li> -[x] </li></ul>|
 |13| I want to specify the social situation: alone, with one other person, with two to several people, or with a crowd| My followers know my social situation| Low| Ramy|<ul><li>-[x] </li></ul>|
