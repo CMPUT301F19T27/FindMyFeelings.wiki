@@ -6,7 +6,7 @@
 
 *Compatible Devices:* FindMyFeelings is compatible with any Android device and is built to work seamlessly with any size or style of Android phone or tablet.
 
-*What Does It Do?* FindMyFeelings, at it's core is built to track your **Moods** while also allowing you to stay up to date on your friends' *most recent* **Moods**. Each individual mood contains a few, mandatory details which are the *type of mood* you're in, as well as the *date* and *time* the mood was experienced. You can also choose to add a *location*, a short *description* of what caused the mood, the *social situation* it occurred in and a *photo* that you may feel describes the mood. Your moods can be **added**, **edited** or **deleted** at any time.
+*What Does It Do?* FindMyFeelings, at it's core is built to track your **Moods** while also allowing you to stay up to date on your friends' *most recent* **Moods**. Each individual mood contains a few, mandatory details which are the *type of mood* you're in, as well as the *date* and *time* the mood was experienced. You can also choose to add a *location*, a short *description* of what caused the mood, the *social situation* it occurred in and a *photo* that you may feel describes the mood. Your moods can be **added**, **edited** or **deleted** at any time you choose.
 
 *Starting Screen:* Upon downloading and opening the app you'll be brought to our login screen. Here you may login using a valid username and password or **Sign Up** by clicking the red `Sign Up` text located at the bottom of the screen.
 
