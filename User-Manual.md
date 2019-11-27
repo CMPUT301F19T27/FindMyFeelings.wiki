@@ -16,6 +16,7 @@ After any successful Sign Up or Login you'll find yourself at our **Home Page**!
 
 
 
+
 ***Home Page***
 
 *About The Home Page:* Any time you log in FindMyFeelings you'll find yourself at your "MoodList". This screen allows you to add, edit and remove moods whenever you choose. From here you can also toggle the `Other's Moods` button to view the **most recent** moods of each of the users you follow. The `My Moods` and `Other's Moods` lists can be swapped between at your will to display whichever list you wish using the toggle style buttons at the top of the screen.
