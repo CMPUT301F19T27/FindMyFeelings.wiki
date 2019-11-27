@@ -41,5 +41,10 @@ After any successful Sign Up or Login you'll find yourself at our **Home Page**!
 
 *Where Is It From?* The map is directly from GoogleMaps, to whom we give credit in the bottom left of the **Map** screen.
 
+*To Note:* The map will only show moods in which users have added the location of their mood which is an optional detail, this means that any moods that don't have a location will not be shown. As a result of this, if your most recent mood doesn't have a location attached your followers will not see the mood on their `Following Map`. The same goes for the moods of users you are following and your `Following Map`, so be sure to add your locations!
+
 *What Does It Show?* The **Map** page has two options, similar to the **Home Page**: My Moods and Other's Moods, each accessible by the toggle style button in the top right of the screen. The map itself shows the moods of the selected party(yours or the users you follow) via the same emoticon used to represent the mood type in the **Home Page**. Upon clicking the mood, the username of the person who the mood belongs to is displayed directly above the emoticon. 
 
+*Navigating Through The Map:* You can change the location you're viewing by dragging the map in any direction(North, East, South, West and everything in between) and can also see all moods near you by clicking the compass rose style button in the top right of the map. This button will take the map to your current location, allowing you to focus on moods in your current area.
+
+**Profile Page**
