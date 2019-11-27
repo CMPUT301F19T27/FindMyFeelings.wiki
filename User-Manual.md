@@ -35,5 +35,11 @@ After any successful Sign Up or Login you'll find yourself at our **Home Page**!
 
 *How To Switch Pages:* In order to navigate seamlessly between our pages we've built a self-highlighting **Navigation Bar** into the bottom of the app. The bar is split into 3 separate buttons, the leftmost representing the `Map`, the middle being the `Home Page` and the rightmost pertaining to the `Profile Page`. The app begins at the **Home Page** with the appropriate button highlighted in the FindMyFeelings red, but upon selecting a different page via the **Navigation Bar** you'll be redirected to the desired page and it's corresponding button will become highlighted while the previously highlighted button will become white in colour.
 
+
+
 ***The Map***
+
+*Where Is It From?* The map is directly from GoogleMaps, to whom we give credit in the bottom left of the **Map** screen.
+
+*What Does It Show?* The **Map** page has two options, similar to the **Home Page**: My Moods and Other's Moods, each accessible by the toggle style button in the top right of the screen. The map itself shows the moods of the selected party(yours or the users you follow) via the same emoticon used to represent the mood type in the **Home Page**. Upon clicking the mood, the username of the person who the mood belongs to is displayed directly above the emoticon. 
 
