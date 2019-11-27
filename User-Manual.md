@@ -47,4 +47,4 @@ After any successful Sign Up or Login you'll find yourself at our **Home Page**!
 
 *Navigating Through The Map:* You can change the location you're viewing by dragging the map in any direction(North, East, South, West and everything in between) and can also see all moods near you by clicking the compass rose style button in the top right of the map. This button will take the map to your current location, allowing you to focus on moods in your current area.
 
-**Profile Page**
+***Profile Page***
