@@ -27,3 +27,7 @@ After any successful Sign Up or Login you'll find yourself at our **Home Page**!
 
 *Viewing Another User's Most Recent Mood:* From the `Other's Moods` page the mood type, time and date of your *Following Users* most recent moods are visible along with their username in a list similar to the `My Moods` list. Upon clicking on any of these moods you'll be able to see the optional details(reason, social situation, location, picture) of the user's moods in a screen similar in appearance to the *Edit/Delete* screen. This gives you a more in depth idea of the moods of the users you follow.
 
+*Filtering Moods:* Located In the very top right of both the `My Moods` and `Others' Moods` pages is our *Moods Filter* button, which allows you to select a specific type of mood you want to see in the mood list, filtering out all other moods in the process. This allows you to effectively sort through a potentially large list of moods. To confirm your desired filters select `OK` to nullify any changes click `CANCEL` and to clear your filter click `REMOVE FILTERS`.
+
+**
+
