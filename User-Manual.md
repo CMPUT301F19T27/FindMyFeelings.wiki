@@ -29,5 +29,11 @@ After any successful Sign Up or Login you'll find yourself at our **Home Page**!
 
 *Filtering Moods:* Located In the very top right of both the `My Moods` and `Others' Moods` pages is our *Moods Filter* button, which allows you to select a specific type of mood you want to see in the mood list, filtering out all other moods in the process. This allows you to effectively sort through a potentially large list of moods. To confirm your desired filters select `OK` to nullify any changes click `CANCEL` and to clear your filter click `REMOVE FILTERS`.
 
-**
+***Navigation***
+
+*The Options:* The screens offered in our app consist of the **Home Page** we described previously as well as the **Map** and **Profile Page** which we will go in depth on in their own sections of this guide.
+
+*How To Switch Pages:* In order to navigate seamlessly between our pages we've built a self-highlighting **Navigation Bar** into the bottom of the app. The bar is split into 3 separate buttons, the leftmost representing the `Map`, the middle being the `Home Page` and the rightmost pertaining to the `Profile Page`. The app begins at the **Home Page** with the appropriate button highlighted in the FindMyFeelings red, but upon selecting a different page via the **Navigation Bar** you'll be redirected to the desired page and it's corresponding button will become highlighted while the previously highlighted button will become white in colour.
+
+***The Map***
 
