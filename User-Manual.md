@@ -49,4 +49,13 @@ After any successful Sign Up or Login you'll find yourself at our **Home Page**!
 
 ***Profile Page***
 
-*Profile Picture:* 
+*Profile Picture:* Your profile picture will be dynamic throughout your FindMyFeelings use. While you don't have any active moods it will simply be a question mark, but once you occupy your `Mood List` with valid moods your profile picture will take on the emoticon of your most recent mood.
+
+*Following A User:* In the bottom right of the **Profile Page** you'll find a floating `+` button similar to the one in your **Home Page**. This button, when pressed opens a search bar which you can use to find and subsequently follow a user using only their username. Upon finding the user you wish to follow using the search bar, simply click the `FOLLOW` button in the bottom right of the segment to send them a request, or `CANCEL` should you wish to abort the process.
+
+*Follow Requests:* Once sent, a follow request will show up in the `Requests` button in the **Profile Page** via a red notification on the button. Should you wish to view your requests, click this button and it will open a fragmented screen that will allow you to see which users have requested to follow you. In order to accept one of these requests, click the user on the list and then the `ACCEPT` button in the bottom right of the segment. Otherwise, click `CANCEL` to exit the screen.
+
+*Follower/Following Lists:* When you open your profile page the bottom half of the page will be occupied by a comprehensive list of the users which you are currently *following*. However you can use the clickable `Followers` and `Following` buttons, which contain the number of users you follow/follow you, to swap the list to a list of your *followers* and back again.
+
+*Logging Out:* Should you wish to log out, simply click the `LOGOUT` button in the top right corner of the **Profile Page** to be immediately redirected to the **Login Screen**.
+
