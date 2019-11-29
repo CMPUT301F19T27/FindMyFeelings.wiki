@@ -3,6 +3,8 @@
 *DESCRIPTION:* Once the app is installed and opened the user will be directed to the **Login** screen. If the user has a valid username/password combination they can enter them in their respective editTexts and click the `Login` button to successfully log in to the app. Otherwise, should the user need to create a new account they can click the `Sign Up` textView located at the bottom of the page to create a new account.
 
 The **Sign Up** screen has 5 editTexts, where the user must enter their first and last name, username, email and desired password. Should a field be missing or the username be taken they will receive an error message. Upon entering all of the valid information and clicking `Sign Up` the account is created and logged in. If the user wants to navigate back to the **Login** screen they can click the `Login` textView at the bottom of the screen similar to before.
+
+
 ***FIGURE 2:*** *MOODLIST AND FOLLOWING MOODLIST SCREENS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Home%20Page%20Final.png)
 *DESCRIPTION:*
