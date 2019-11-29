@@ -8,6 +8,7 @@ The **Sign Up** screen has 5 editTexts, where the user must enter their first an
 
 ***FIGURE 2:*** *MOODLIST AND FOLLOWING MOODLIST SCREENS*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Home%20Page%20Final.png)
+
 *DESCRIPTION:*
 After Successful login the user is directed to the **MoodList** screen which displays all the users moods. The user has the option to switch back and forth between a list of their personal moods and a list of the most recent mood of all the users they currently follow by utilizing the self-highlighting buttons located at the top of the screen. 
 The user is able to directly see the Mood associated with each entry with our intuitive emojis.
