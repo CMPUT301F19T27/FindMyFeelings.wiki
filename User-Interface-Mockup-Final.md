@@ -20,6 +20,11 @@ The user is able to directly see the Mood associated with each entry with our in
 
 ***Figure 4.*** *Home Page Fragments*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Bottom%20Nav%20Final.png)
+*DESCRIPTION:* At the bottom of every screen in the app there exists a Bottom Navigation Bar.
+
+This bar shows which screen the user is currently accessing by highlighting the screen's respective button in red and also allows the user to move to either of the other 2 screens at any time simply by clicking the desired screen's corresponding button. Any time an unhighlighted button is clicked it becomes highlighted in red and the user is directed to the desired screen. This allows for smooth navigation 
+
+
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Page%20Final.png)
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Frags%20Final.png)
 
