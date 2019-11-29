@@ -1,5 +1,7 @@
 ## UML Use Case Diagram
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/UML/Use%20Case%20Diagram.PNG)
+![UML](https://raw.githubusercontent.com/CMPUT301F19T27/FindMyFeelings/master/images/UML/UML.jpg)
+
 
 
 The `Main Activity` controls the sign in process. If a user needs to create a new account there is a sign-up button that leads to `SignupActivity` where users can register. Upon Successful sign-in, the user can add a Mood using the floating action button calling the `EventFragment`. All moods are displayed through `MoodCustomList` on the `HomepageActivity`. 
