@@ -1,4 +1,4 @@
-## UML Use Case Diagram
+## UML Class Diagram
 ![UML](https://raw.githubusercontent.com/CMPUT301F19T27/FindMyFeelings/master/images/UML/UML.jpg)
 
 
