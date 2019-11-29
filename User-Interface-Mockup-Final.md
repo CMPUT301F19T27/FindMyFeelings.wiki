@@ -16,6 +16,8 @@ The user is able to directly see the Mood associated with each entry with our in
 ***Figure 3.*** *Home Page Fragments*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Home%20Fragments%20Final.png)
 
+
+***Figure 4.*** *Home Page Fragments*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Bottom%20Nav%20Final.png)
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Page%20Final.png)
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Frags%20Final.png)
