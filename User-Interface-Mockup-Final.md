@@ -32,7 +32,7 @@ A mood can be edited at any time simply by clicking on it in the **My Moods** li
 From both of these lists there is also a **filter** button located in the top right corner of the screen. This button opens a filter fragment that allows the user to select which mood types they wish to see and, upon confirming the lists will be changed to only show moods of that type.
 
 
-***Figure 4.*** *Home Page Fragments*
+***Figure 4.*** *PROFILE PAGE*
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Bottom%20Nav%20Final.png)
 *DESCRIPTION:* At the bottom of every screen in the app there exists a Bottom Navigation Bar.
