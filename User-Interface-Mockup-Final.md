@@ -14,6 +14,7 @@ After Successful login the user is directed to the **MoodList** screen which dis
 The user is able to directly see the Mood associated with each entry with our intuitive emojis.
 
 ***Figure 3.*** *Home Page Fragments*
+
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Home%20Fragments%20Final.png)
 
 
