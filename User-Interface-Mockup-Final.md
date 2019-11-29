@@ -27,6 +27,7 @@ From both of these lists there is also a **filter** button located in the top ri
 ***Figure 4.*** *PROFILE PAGE*
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Bottom%20Nav%20Final.png)
+
 *DESCRIPTION:* At the bottom of every screen in the app there exists a Bottom Navigation Bar.
 
 This bar shows which screen the user is currently accessing by highlighting the screen's respective button in red and also allows the user to move to either of the other 2 screens at any time simply by clicking the desired screen's corresponding button. Any time an unhighlighted button is clicked it becomes highlighted in red and the user is directed to the desired screen. This allows for smooth navigation throughout the app, minimizing cumbersome user actions in order to get to the desired screen. The app is categorized into 3 main sections as intuitively shown by the navigation bar - further actions may be taken from each main screen. 
