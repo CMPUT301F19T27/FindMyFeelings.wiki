@@ -33,6 +33,7 @@ From both of these lists there is also a **filter** button located in the top ri
 
 
 ***Figure 4.*** *Home Page Fragments*
+
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Bottom%20Nav%20Final.png)
 *DESCRIPTION:* At the bottom of every screen in the app there exists a Bottom Navigation Bar.
 
@@ -40,5 +41,13 @@ This bar shows which screen the user is currently accessing by highlighting the 
 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Page%20Final.png)
+
+
+***Figure 6.*** *PROFILE SCREEN AND FRAGMENTS*
+
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Frags%20Final.png)
+*DESCRIPTION:* The **Requests** Fragment is accessible from the `Requests` button in the upper right side of the screen. This screen displays a listview of users that have requested to follow the user, each request has the option to be accepted upon being clicked. 
+
+The **Search** Fragment is accessible from the `+` floating action button in the bottom right of the screen. This Fragment contains an EditText that allows the user to _Search_ for other users whom they may wish to follow. Upon clicking on a desired profile the user can click `OK` to send the follow request or `CANCEL` to abort.
+
 
