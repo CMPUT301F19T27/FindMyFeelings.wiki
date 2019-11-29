@@ -48,9 +48,10 @@ This bar shows which screen the user is currently accessing by highlighting the 
 ***Figure 6.*** *PROFILE SCREEN AND FRAGMENTS*
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Frags%20Final.png)
+
 *DESCRIPTION:* The **Requests** Fragment is accessible from the `Requests` button in the upper right side of the screen. This screen displays a listview of users that have requested to follow the user, each request has the option to be accepted upon being clicked. 
 
-The **Search** Fragment is accessible from the `+` floating action button in the bottom right of the screen. This Fragment contains an EditText that allows the user to _Search_ for other users whom they may wish to follow. Upon clicking on a desired profile the user can click `OK` to send the follow request or `CANCEL` to abort.
+The **Search** Fragment is accessible from the `+` floating action button in the bottom right of the screen. This Fragment contains an EditText that allows the user to _Search_ for other users whom they may wish to follow. Upon typing, real time result filtering occurs, displaying all the valid accounts. Upon clicking on a desired profile the user can click `OK` to send the follow request or `CANCEL` to abort. As a fail safe, there is a search button. If for any reason the auto complete does not work, the user has the option to click the search button. After the user has sent the request, the requested account should get notification of the request as described in the previous figure. 
 
 ***Figure 7.*** *MAP*
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Map%20Final.png)
