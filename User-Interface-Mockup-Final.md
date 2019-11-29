@@ -42,6 +42,7 @@ This bar shows which screen the user is currently accessing by highlighting the 
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Page%20Final.png)
 
+*DESCRIPTION:* The **Profile Page** is accessed from the right-most button in the bottom navigation bar. This page contains the user's *profile picture* which is the emoticon that corresponds to their most recent mood, as well as their username. The bottom-half of the page is occupied by the **Following/Followers List** which default displays the names and usernames of all the individuals the user is following. The user can change what occupies the list by clicking `Followers` button which displays the number of followers the user has. The list can be swapped back and forth by using the `Followers` and `Following` buttons.
 
 ***Figure 6.*** *PROFILE SCREEN AND FRAGMENTS*
 
