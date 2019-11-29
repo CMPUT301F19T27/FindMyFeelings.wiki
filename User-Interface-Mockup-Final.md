@@ -17,14 +17,6 @@ The user is able to directly see the Mood associated with each entry with our in
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Home%20Fragments%20Final.png)
 
-*DESCRIPTION:*
-After Successful login the user is directed to the **MoodList** screen which displays all the users moods. The user has the option to switch back and forth between a list of their personal moods and a list of the most recent mood of all the users they currently follow by utilizing the self-highlighting buttons located at the top of the screen. 
-The user is able to directly see the Mood associated with each entry with our intuitive emojis.
-
-***Figure 3.*** *Home Page Fragments*
-
-![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Home%20Fragments%20Final.png)
-
 *DESCRIPTION:* From the **Home/MoodList Page** a users is able to add, edit, and delete moods by accessing a fragment. Should the user wish to create a new mood they can click the floating `+` button in the very bottom right of the view. This button will open a fragment where the user is asked to select a mood type in order to create a mood. The date and time of the mood are default set to the current date and time, but can be changed with the `Custom Date` checkbox which opens date and time pickers. All other details of a mood are on an opt in basis and can be added, changed and removed from the mood at any time using the edit function. Once the user is satisfied with their new mood they can select `OK` to lock it in, otherwise they may select `CANCEL` or `DELETE` to abort the process.
 
 A mood can be edited at any time simply by clicking on it in the **My Moods** list. This will open a fragment similar to the one for add, only the fields will be filled with the previous data. The user can change any aspect of the mood in this fragment and once again lock it in or abort. Clicking on an **Other's Moods** list mood will open a similar, view only fragment that shows the in-depth details of the mood, though fields in this fragment are immutable.
