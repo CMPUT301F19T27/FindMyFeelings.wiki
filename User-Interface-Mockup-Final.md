@@ -39,10 +39,11 @@ From both of these lists there is also a **filter** button located in the top ri
 
 This bar shows which screen the user is currently accessing by highlighting the screen's respective button in red and also allows the user to move to either of the other 2 screens at any time simply by clicking the desired screen's corresponding button. Any time an unhighlighted button is clicked it becomes highlighted in red and the user is directed to the desired screen. This allows for smooth navigation throughout the app, minimizing cumbersome user actions in order to get to the desired screen. The app is categorized into 3 main sections as intuitively shown by the navigation bar - further actions may be taken from each main screen. 
 
+***Figure 5.*** *PROFILE PAGE*
 
 ![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Profile%20Page%20Final.png)
 
-*DESCRIPTION:* The **Profile Page** is accessed from the right-most button in the bottom navigation bar. This page contains the user's *profile picture* which is the emoticon that corresponds to their most recent mood, as well as their username. The bottom-half of the page is occupied by the **Following/Followers List** which default displays the names and usernames of all the individuals the user is following. The user can change what occupies the list by clicking `Followers` button which displays the number of followers the user has. The list can be swapped back and forth by using the `Followers` and `Following` buttons.
+*DESCRIPTION:* The **Profile Page** is accessed from the right-most button in the *bottom navigation bar*. This page contains the user's *profile picture* which is the emoticon that corresponds to their most recent mood, as well as their username. The bottom-half of the page is occupied by the **Following/Followers List** which default displays the names and usernames of all the individuals the user is following. The user can change what occupies the list by clicking `Followers` button which displays the number of followers the user has. The list can be swapped back and forth by using the `Followers` and `Following` buttons.
 
 ***Figure 6.*** *PROFILE SCREEN AND FRAGMENTS*
 
@@ -51,4 +52,9 @@ This bar shows which screen the user is currently accessing by highlighting the 
 
 The **Search** Fragment is accessible from the `+` floating action button in the bottom right of the screen. This Fragment contains an EditText that allows the user to _Search_ for other users whom they may wish to follow. Upon clicking on a desired profile the user can click `OK` to send the follow request or `CANCEL` to abort.
 
+***Figure 7.*** *MAP*
+![](https://github.com/CMPUT301F19T27/FindMyFeelings/blob/master/images/interface_images/Map%20Final.png)
 
+*DESCRIPTION:* The **Map** feature is viewable by clicking the leftmost button in the *bottom navigation bar*. Once accessed the **Map** will default to show a GoogleMaps map that contains mood emoticons at any location that a mode was added/edited with the `Use Location` checkbox selected. Using the *toggle-style* self-highlighting buttons in the top right of the **Map** page the user can swap between a map showing their own moods and a map showing the recent moods of the users which they follow. 
+
+Note: Only moods with the `Use Location` checkbox selected will show up on the **Map**. This applies for the *My Moods* map as well as the *Other's Moods* map.
