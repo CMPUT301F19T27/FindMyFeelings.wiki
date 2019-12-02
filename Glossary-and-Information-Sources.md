@@ -53,8 +53,9 @@ Eckman later extended his list of emotions to include other, less easily recogni
 For more info visit: https://www.verywellmind.com/an-overview-of-the-types-of-emotions-4163976
 
 # Compatibility 
-Min SDK: 22
-Max SDK: 29
+**Min SDK:** 22
+
+**Max SDK:** 29
 
 
 # License
